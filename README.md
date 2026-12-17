@@ -1,85 +1,100 @@
-# 👋 Hey, I'm Karthikeyan S
+# Karthikeyan S | Software Engineer
 
-### Aspiring Software Engineer | B.Tech CSBS '27 | Java · Python · Dart · Flutter
+### Building Software. Solving Problems. Learning Every Day.
 
 <p align="left">
-  <img src="https://img.shields.io/badge/Software_Engineering-Primary_Focus-2563EB?style=flat-square" alt="Software Engineering" />
-  <img src="https://img.shields.io/badge/Mobile_Development-Also_Interested-0EA5E9?style=flat-square" alt="Mobile Development" />
-  <img src="https://img.shields.io/badge/Open_to_Opportunities-22C55E?style=flat-square" alt="Open to Opportunities" />
+  <img src="https://img.shields.io/badge/B.Tech-CSBS_2027-2563EB?style=flat-square" alt="B.Tech CSBS 2027" />
+  <img src="https://img.shields.io/badge/Primary_Focus-Software_Engineering-0EA5E9?style=flat-square" alt="Software Engineering" />
+  <img src="https://img.shields.io/badge/Also_Interested-Mobile_Development-14B8A6?style=flat-square" alt="Mobile Development" />
 </p>
 
-I'm a Computer Science and Business Systems undergraduate passionate about building reliable software and solving real-world problems through technology.
+I'm an aspiring Software Engineer pursuing **B.Tech in Computer Science and Business Systems** at PSNA College of Engineering and Technology.
 
-I have hands-on experience in software development, REST API integration, debugging, and mobile application development. Through my internship and technical projects, I've explored application development, machine learning, and IoT-based solutions.
+I enjoy developing practical software solutions, exploring new technologies, and solving engineering challenges. My experience spans software development, mobile application development, REST API integration, debugging, and AI/ML-based projects.
 
-I believe in learning by building, improving through experimentation, and turning ideas into useful products.
+I believe in learning by building, strengthening fundamentals, and continuously improving the way I write and develop software.
 
-- 🎓 **Education:** B.Tech – Computer Science and Business Systems (2023–2027)
-- 💻 **Primary Interest:** Software Engineering
+- 🎓 **Education:** B.Tech CSBS (2023–2027)
+- 💻 **Primary Focus:** Software Engineering
 - 📱 **Additional Interest:** Mobile Application Development
-- 🧠 **Core Fundamentals:** Data Structures, Algorithms and Object-Oriented Programming
-- 🌱 **Currently Growing:** Java, Python, problem-solving and software development
+- 🧠 **Fundamentals:** Data Structures, Algorithms & OOP
+- 🌱 **Currently Exploring:** Problem-solving, software design and application development
 
 ---
 
 ## ⚡ Technical Skills
 
-| Category | Technologies |
-|---|---|
-| **Programming Languages** | Java, Python, Dart, SQL |
-| **Development** | Flutter, Flask, Firebase, REST APIs |
-| **Web Technologies** | HTML5, CSS3 |
-| **AI & Machine Learning** | YOLOv8, CNN, OpenCV |
-| **Developer Tools** | Git, GitHub, VS Code, Android Studio |
+### Programming Languages
 
-### Technology Stack
+<p>
+  <img src="https://skillicons.dev/icons?i=java,python,dart" alt="Java Python Dart" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
+</p>
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=java,python,dart,flutter,firebase,flask,html,css,git,github,vscode,androidstudio" alt="Technology stack" />
+### Development & Frameworks
+
+<p>
+  <img src="https://skillicons.dev/icons?i=flutter,firebase,flask,html,css" alt="Development technologies" />
+  <img src="https://img.shields.io/badge/REST_APIs-009688?style=for-the-badge" alt="REST APIs" />
+</p>
+
+### AI & Machine Learning
+
+<p>
+  <img src="https://img.shields.io/badge/YOLOv8-111F68?style=for-the-badge" alt="YOLOv8" />
+  <img src="https://img.shields.io/badge/CNN-6A5ACD?style=for-the-badge" alt="CNN" />
+  <img src="https://skillicons.dev/icons?i=opencv" alt="OpenCV" />
+</p>
+
+### Developer Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio" alt="Developer tools" />
 </p>
 
 ---
 
 ## 💼 Experience
 
-### Web Developer Intern — ProJenius Innovation Technology Pvt. Ltd.
+### Web Developer Intern
+**ProJenius Innovation Technology Pvt. Ltd.**
 
-**June 2026 – July 2026**
+📅 June 2026 – July 2026
 
-- Developed responsive, mobile-friendly and cross-browser-compatible web interfaces using HTML5 and CSS3.
-- Collaborated with the development team to analyse technical issues, debug software components and improve user interface functionality.
-- Used Git for version control and followed collaborative software development practices.
+- Applied software development principles to design and develop responsive, mobile-friendly and cross-browser-compatible web interfaces using HTML5 and CSS3.
+- Collaborated with the development team to analyse technical issues, debug software components and enhance user interface functionality.
+- Utilized Git for version control and followed collaborative software development practices to maintain consistent and reliable code.
 
 ---
 
 ## 🚀 Featured Projects
 
 ### 🛢️ OilSense
-
 **Mobile Application Developer**
 
-*Flutter · Dart · Firebase · REST APIs · IoT*
+`Flutter` `Dart` `Firebase` `REST APIs` `IoT`
 
-An IoT-integrated mobile application designed for real-time cooking oil quality monitoring and used cooking oil management.
+An IoT-integrated mobile application designed to address real-time cooking oil quality monitoring and used cooking oil management.
 
-- Developed a mobile application connecting IoT hardware with a digital monitoring platform.
+- Designed and developed a mobile application connecting IoT hardware with a digital monitoring platform.
 - Integrated Firebase and REST APIs for communication and data exchange.
-- Built responsive dashboards to visualize oil quality parameters and support data-driven monitoring.
+- Developed responsive dashboards to visualize oil quality parameters and support data-driven decision-making.
 
-**Recognition:** BBIC 2.0 – Second Prize (₹30,000) · Patent Application Filed
+**Recognition:** BBIC 2.0 – Second Prize (₹30,000)
+
+**Patent:** Application No. `202641021791`
 
 ---
 
 ### 🍉 Farmelon
-
 **ML & Application Developer**
 
-*Python · CNN · Flutter · Dart*
+`Python` `CNN` `Flutter` `Dart`
 
-A machine learning-based application for watermelon pest and disease detection.
+A machine learning-based solution for watermelon pest and disease detection.
 
 - Developed a CNN-based image classification model achieving **89% prediction accuracy**.
-- Integrated the trained model into a Flutter application for accessible disease detection.
+- Integrated the trained machine learning model into a Flutter application.
 - Worked on image preprocessing and dataset preparation to improve model performance.
 
 **Recognition:** HackXelerate 2025 – Domain Prize (₹15,000)
@@ -87,32 +102,30 @@ A machine learning-based application for watermelon pest and disease detection.
 ---
 
 ### 🪐 ExoPlanet Explorer
-
 **Mobile Application Developer**
 
-*Flutter · Dart · Gemini API*
+`Flutter` `Dart` `Gemini API`
 
-An interactive educational application that simplifies the exploration of exoplanets and astronomical concepts.
+An interactive educational application designed to simplify the exploration of exoplanets and astronomical concepts.
 
 - Developed an interactive application with educational content and responsive interfaces.
-- Integrated the Gemini API for conversational assistance.
-- Created an interactive mini-game to improve the learning experience.
+- Integrated the Gemini API to provide AI-powered conversational assistance.
+- Created an interactive mini-game to enhance the learning experience.
 
 **Recognition:** NASA Space Apps Challenge 2024 – Global Nominee
 
 ---
 
 ### 🚦 Smart Traffic System
-
 **ML Developer**
 
-*Machine Learning · Supervised Learning · Data Preprocessing*
+`Machine Learning` `Supervised Learning` `Data Preprocessing`
 
 A machine learning project focused on predicting traffic congestion using historical and real-time traffic data.
 
-- Applied data preprocessing techniques to prepare traffic datasets.
-- Developed and trained a supervised machine learning model.
-- Evaluated model performance to assess traffic congestion prediction effectiveness.
+- Applied analytical and machine learning techniques to develop a traffic congestion prediction model.
+- Performed data preprocessing and supervised model training.
+- Evaluated model performance to assess prediction effectiveness.
 
 **Recognition:** Hackerrupt 2024 – Fourth Place
 
@@ -139,13 +152,23 @@ A machine learning project focused on predicting traffic congestion using histor
 
 ### OilSense – IoT-Based Cooking Oil Quality Monitoring System
 
-- **Status:** Patent application filed
+- **Status:** Patent Application Filed
 - **Application Number:** `202641021791`
-- Designed to address real-world challenges through real-time cooking oil quality assessment.
+- **Focus:** Real-time cooking oil quality assessment using an IoT-integrated monitoring solution.
 
 ---
 
-## 🎓 Certifications
+## 🎓 Education
+
+**B.Tech – Computer Science and Business Systems**
+
+PSNA College of Engineering and Technology, Dindigul
+
+📅 2023 – 2027 | **CGPA: 7.20/10**
+
+---
+
+## 📚 Certifications
 
 - **Build Apps with Flutter Badge** – Google Developer Program · July 2025
 - **Introduction to Python** – Infosys Springboard · October 2023
@@ -168,7 +191,7 @@ A machine learning project focused on predicting traffic congestion using histor
 
 ## 🌐 Connect With Me
 
-<p align="left">
+<p align="center">
   <a href="https://linkedin.com/in/karthikeyan-s-956227217/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
@@ -185,7 +208,7 @@ A machine learning project focused on predicting traffic congestion using histor
 
 ---
 
-<h3 align="center">💡 Learn. Build. Solve. Repeat.</h3>
+<h3 align="center">Building Today. Engineering Tomorrow. 🚀</h3>
 
 <p align="center">
   <i>Turning curiosity into code and ideas into impact.</i>
