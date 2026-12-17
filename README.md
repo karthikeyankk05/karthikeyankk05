@@ -1,227 +1,178 @@
-# 👋 Hi, I'm Karthikeyan S
+# 👋 Hey, I'm Karthikeyan S
 
-🚀 **B.Tech – Computer Science and Business Systems**
-📱 Flutter Developer | 🤖 AI/ML Developer | 🌐 IoT Enthusiast
+### Aspiring Software Engineer | B.Tech CSBS '27 | Java · Python · Dart · Flutter
 
-I build intelligent real-world applications by combining **Artificial Intelligence, IoT, and Mobile Development** to create scalable and impactful solutions. Passionate about deploying AI models into production-ready systems with a strong focus on performance, usability, and automation.
+\<p align="left">
+&#x20; \<img src="[https://img.shields.io/badge/Software_Engineering-Primary_Focus-2563EB?style=flat-square](https://img.shields.io/badge/Software_Engineering-Primary_Focus-2563EB?style=flat-square)" />
+&#x20; \<img src="[https://img.shields.io/badge/Mobile_Development-Also_Interested-0EA5E9?style=flat-square](https://img.shields.io/badge/Mobile_Development-Also_Interested-0EA5E9?style=flat-square)" />
+&#x20; \<img src="[https://img.shields.io/badge/Open_to_Opportunities-22C55E?style=flat-square](https://img.shields.io/badge/Open_to_Opportunities-22C55E?style=flat-square)" />
+\</p>
 
----
+I'm a Computer Science and Business Systems undergraduate passionate about building reliable software and solving real-world problems through technology.
 
-# 🔧 Tech Stack
+I have hands-on experience in software development, REST API integration, debugging, and mobile application development. Through my internship and technical projects, I've explored application development, machine learning, and IoT-based solutions.
 
-## 👨‍💻 Programming Languages
+I believe in learning by building, improving through experimentation, and turning ideas into useful products.
 
-* Python
-* Dart
-* Java
-* C++
-
----
-
-## 🤖 AI / Machine Learning
-
-* YOLOv8
-* TensorFlow
-* OpenCV
-* CNN
-* Computer Vision
-* Image Processing
-* Emotion Detection
-* Face Recognition
-* NLP
-* LLM Integration
+- 🎓 **Education:** B.Tech – Computer Science and Business Systems (2023–2027)
+- 💻 **Primary Interest:** Software Engineering
+- 📱 **Additional Interest:** Mobile Application Development
+- 🧠 **Core Fundamentals:** Data Structures, Algorithms and Object-Oriented Programming
+- 🌱 **Currently Growing:** Java, Python, problem-solving and software development
 
 ---
 
-## 📱 Mobile App Development
+## ⚡ Technical Skills
 
-* Flutter
-* Firebase
-* REST APIs
-* Google Maps API
-* ML Kit
+| Category                  | Technologies                         |
+| ------------------------- | ------------------------------------ |
+| **Programming Languages** | Java, Python, Dart, SQL              |
+| **Development**           | Flutter, Flask, Firebase, REST APIs  |
+| **Web Technologies**      | HTML5, CSS3                          |
+| **AI & Machine Learning** | YOLOv8, CNN, OpenCV                  |
+| **Developer Tools**       | Git, GitHub, VS Code, Android Studio |
 
----
+### Technology Stack
 
-## 🌐 Backend & Web
-
-* Flask
-* HTML
-* CSS
-* JavaScript
-
----
-
-## 🛠 Tools & Platforms
-
-* Git
-* GitHub
-* Android Studio
-* VS Code
-* SQLite
-* Firebase
-* Google APIs
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=java,python,dart,flutter,firebase,flask,html,css,git,github,vscode,androidstudio](https://skillicons.dev/icons?i=java,python,dart,flutter,firebase,flask,html,css,git,github,vscode,androidstudio)" alt="Technology stack" />
+\</p>
 
 ---
 
-# 🏆 Achievements
+## 💼 Experience
 
-* 🚀 **IIT Madras NIRMAAN** – Startup Incubation Program (Pratham)
-* 🥈 **BBIC 2.0** – 2nd Prize (₹30,000)
-* 🥉 **Ideathon 2025** – 3rd Prize (₹10,000)
-* 🌍 **NASA Space Apps Challenge 2024** – Global Nominee
-* 🧠 **Hackerrupt 2024** – 4th Place
-* 🥇 **HackXelerate’25** – Domain Prize Winner (₹15,000)
-* 👮 **Karnataka State Police Hackathon** – Advanced to Level 2
-* 🌐 **Visai 2024 International Project Competition** – 6th Place
+### Web Developer Intern — ProJenius Innovation Technology Pvt. Ltd.
 
----
+**June 2026 – July 2026**
 
-# 🚀 Featured Projects
-
-## 🛢 OilSense
-
-IoT-enabled oil quality monitoring system focused on detecting unsafe reuse of cooking oil using real-time monitoring dashboards aligned with RUCO standards.
-
-### 🔹 Features
-
-* Real-time oil quality monitoring
-* IoT sensor integration
-* Firebase cloud connectivity
-* Mobile dashboard for live analytics
-* REST API communication
-
-### 🛠 Tech Stack
-
-`Flutter` `Firebase` `REST APIs` `IoT`
+- Developed responsive, mobile-friendly and cross-browser-compatible web interfaces using HTML5 and CSS3.
+- Collaborated with the development team to analyse technical issues, debug software components and improve user interface functionality.
+- Used Git for version control and followed collaborative software development practices.
 
 ---
 
-## 🎧 EmotiTune
+## 🚀 Featured Projects
 
-Real-time emotion-based music recommendation system using webcam-based facial emotion detection and AI-driven recommendations.
+### 🛢️ OilSense
 
-### 🔹 Features
+**Mobile Application Developer**
 
-* YOLOv8 emotion detection
-* OpenCV video processing
-* Flask backend integration
-* Spotify API recommendations
-* Real-time inference optimization
+*Flutter · Dart · Firebase · REST APIs · IoT*
 
-### 🛠 Tech Stack
+An IoT-integrated mobile application designed for real-time cooking oil quality monitoring and used cooking oil management.
 
-`Python` `YOLOv8` `OpenCV` `Flask` `REST APIs`
+- Developed a mobile application connecting IoT hardware with a digital monitoring platform.
+- Integrated Firebase and REST APIs for communication and data exchange.
+- Built responsive dashboards to visualize oil quality parameters and support data-driven monitoring.
 
----
-
-## 🍉 Farmelon
-
-AI-powered crop disease and pest detection system for watermelon farms with IoT monitoring and mobile app integration.
-
-### 🔹 Features
-
-* CNN-based disease detection
-* 89% prediction accuracy
-* Firebase backend integration
-* Real-time monitoring system
-* Agricultural insights dashboard
-
-### 🛠 Tech Stack
-
-`CNN` `Python` `Firebase` `Flutter` `IoT`
+**Recognition:** BBIC 2.0 – Second Prize (₹30,000) · Patent Application Filed
 
 ---
 
-## 📍 GeoAttendance
+### 🍉 Farmelon
 
-Smart geofencing-based attendance management system with GPS validation and secure authentication.
+**ML & Application Developer**
 
-### 🔹 Features
+*Python · CNN · Flutter · Dart*
 
-* Geofencing attendance
-* Real-time GPS validation
-* Firebase backend
-* Secure authentication workflows
-* Proxy attendance prevention
+A machine learning-based application for watermelon pest and disease detection.
 
-### 🛠 Tech Stack
+- Developed a CNN-based image classification model achieving **89% prediction accuracy**.
+- Integrated the trained model into a Flutter application for accessible disease detection.
+- Worked on image preprocessing and dataset preparation to improve model performance.
 
-`Flutter` `Firebase` `Google Maps API` `ML Kit`
+**Recognition:** HackXelerate 2025 – Domain Prize (₹15,000)
 
 ---
 
-## 🌌 ExoPlanet Explorer
+### 🪐 ExoPlanet Explorer
 
-Interactive exoplanet exploration mobile app with AI chatbot integration and mini-game experience.
+**Mobile Application Developer**
 
-### 🔹 Features
+*Flutter · Dart · Gemini API*
 
-* AI chatbot integration
-* Space dataset integration
-* Interactive Flutter UI
-* Space shooter mini-game
-* Real-time exoplanet information
+An interactive educational application that simplifies the exploration of exoplanets and astronomical concepts.
 
-### 🛠 Tech Stack
+- Developed an interactive application with educational content and responsive interfaces.
+- Integrated the Gemini API for conversational assistance.
+- Created an interactive mini-game to improve the learning experience.
 
-`Flutter` `Firebase` `Gemini API`
+**Recognition:** NASA Space Apps Challenge 2024 – Global Nominee
 
 ---
 
-## 🚦 Smart Traffic System
+### 🚦 Smart Traffic System
 
-Machine learning-based traffic congestion prediction and adaptive traffic signal optimization system.
+**ML Developer**
 
-### 🔹 Features
+*Machine Learning · Supervised Learning · Data Preprocessing*
 
-* Traffic prediction models
-* Signal optimization workflows
-* Feature engineering
-* Traffic data preprocessing
-* ML-based congestion analysis
+A machine learning project focused on predicting traffic congestion using historical and real-time traffic data.
 
-### 🛠 Tech Stack
+- Applied data preprocessing techniques to prepare traffic datasets.
+- Developed and trained a supervised machine learning model.
+- Evaluated model performance to assess traffic congestion prediction effectiveness.
 
-`Python` `Machine Learning` `IoT`
+**Recognition:** Hackerrupt 2024 – Fourth Place
 
 ---
 
-# 📜 Patent
+## 🏆 Achievements & Recognition
 
-## 🛢 OilSense
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/NASA_Space_Apps_2024-Global_Nominee-0B3D91?style=for-the-badge](https://img.shields.io/badge/NASA_Space_Apps_2024-Global_Nominee-0B3D91?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/BBIC_2.0-Second_Prize-DAA520?style=for-the-badge](https://img.shields.io/badge/BBIC_2.0-Second_Prize-DAA520?style=for-the-badge)" />
+\</p>
 
-**Patent Application No:** 202641021791
-Filed at the **Indian Patent Office, Chennai**
-
-Smart oil quality monitoring solution for detecting **Total Polar Materials (TPM)** in used cooking oil through real-time sensing and analytics.
-
----
-
-# 📚 Certifications
-
-* 🐍 Introduction to Python – Infosys Springboard
-* ☁ Google Skill Badges – Google Cloud Skills Boost
-* 📱 Build Apps with Flutter Badge – Google Developer Program
+| Competition                    | Achievement               | Project              |
+| ------------------------------ | ------------------------- | -------------------- |
+| NASA Space Apps Challenge 2024 | 🌍 Global Nominee         | ExoPlanet Explorer   |
+| BBIC 2.0                       | 🥈 Second Prize – ₹30,000 | OilSense             |
+| HackXelerate 2025              | 🏆 Domain Prize – ₹15,000 | Farmelon             |
+| Ideathon 2025                  | 🥉 Third Prize – ₹10,000  | OilSense             |
+| Hackerrupt 2024                | 4th Place                 | Smart Traffic System |
 
 ---
 
-# 📫 Connect With Me
+## 📜 Patent Application
 
-* 📧 Email: [karthikeyankk0059@gmail.com](mailto:karthikeyankk0059@gmail.com)
-* 💼 LinkedIn: https://www.linkedin.com/in/karthikeyan-s-956227217
-* 💻 GitHub: https://github.com/karthikeyankk05
+### OilSense – IoT-Based Cooking Oil Quality Monitoring System
 
----
-
-# 💡 Currently Exploring
-
-* Edge AI & On-device ML
-* LLM-integrated Applications
-* AI + Sustainability Systems
-* Scalable Startup Architecture
-* Intelligent IoT Automation
+- **Status:** Patent application filed
+- **Application Number:** `202641021791`
+- Designed to address real-world challenges through real-time cooking oil quality assessment.
 
 ---
 
-⭐ *Open to collaborations in AI, Flutter, IoT, and innovative real-world technology solutions.*
+## 🎓 Certifications
+
+- **Build Apps with Flutter Badge** – Google Developer Program · July 2025
+- **Introduction to Python** – Infosys Springboard · October 2023
+- **Google Cloud Skill Badges** – Google Cloud Skills Boost · October–December 2023
+
+---
+
+## 📊 GitHub Statistics
+
+\<p align="center">
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=karthikeyankk05&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=karthikeyankk05\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" alt="GitHub Stats" />
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=karthikeyankk05&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=karthikeyankk05\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages" />
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://streak-stats.demolab.com?user=karthikeyankk05&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=karthikeyankk05\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak" />
+\</p>
+
+---
+
+## 🌐 Connect With Me
+
+\<p align="left">   \<a href="[https://linkedin.com/in/karthikeyan-s-956227217/](https://linkedin.com/in/karthikeyan-s-956227217/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="[https://karthikeyankk0059-portfolio.vercel.app/](https://karthikeyankk0059-portfolio.vercel.app/)">     \<img src="[https://img.shields.io/badge/Portfolio-Explore-000000?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-Explore-000000?style=for-the-badge\&logo=vercel\&logoColor=white)" />   \</a>   \<a href="[https://github.com/karthikeyankk05](https://github.com/karthikeyankk05)">     \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="mailto\:karthikeyankk0059\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a> \</p>
+
+---
+
+\<p align="center">
+&#x20; \### 💡 Learn. Build. Solve. Repeat.
+&#x20; \<i>Turning curiosity into code and ideas into impact.\</i>
+\</p>
