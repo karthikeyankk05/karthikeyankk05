@@ -2,11 +2,11 @@
 
 ### Aspiring Software Engineer | B.Tech CSBS '27 | Java · Python · Dart · Flutter
 
-\<p align="left">
-&#x20; \<img src="[https://img.shields.io/badge/Software_Engineering-Primary_Focus-2563EB?style=flat-square](https://img.shields.io/badge/Software_Engineering-Primary_Focus-2563EB?style=flat-square)" />
-&#x20; \<img src="[https://img.shields.io/badge/Mobile_Development-Also_Interested-0EA5E9?style=flat-square](https://img.shields.io/badge/Mobile_Development-Also_Interested-0EA5E9?style=flat-square)" />
-&#x20; \<img src="[https://img.shields.io/badge/Open_to_Opportunities-22C55E?style=flat-square](https://img.shields.io/badge/Open_to_Opportunities-22C55E?style=flat-square)" />
-\</p>
+<p align="left">
+  <img src="https://img.shields.io/badge/Software_Engineering-Primary_Focus-2563EB?style=flat-square" alt="Software Engineering" />
+  <img src="https://img.shields.io/badge/Mobile_Development-Also_Interested-0EA5E9?style=flat-square" alt="Mobile Development" />
+  <img src="https://img.shields.io/badge/Open_to_Opportunities-22C55E?style=flat-square" alt="Open to Opportunities" />
+</p>
 
 I'm a Computer Science and Business Systems undergraduate passionate about building reliable software and solving real-world problems through technology.
 
@@ -24,19 +24,19 @@ I believe in learning by building, improving through experimentation, and turnin
 
 ## ⚡ Technical Skills
 
-| Category                  | Technologies                         |
-| ------------------------- | ------------------------------------ |
-| **Programming Languages** | Java, Python, Dart, SQL              |
-| **Development**           | Flutter, Flask, Firebase, REST APIs  |
-| **Web Technologies**      | HTML5, CSS3                          |
-| **AI & Machine Learning** | YOLOv8, CNN, OpenCV                  |
-| **Developer Tools**       | Git, GitHub, VS Code, Android Studio |
+| Category | Technologies |
+|---|---|
+| **Programming Languages** | Java, Python, Dart, SQL |
+| **Development** | Flutter, Flask, Firebase, REST APIs |
+| **Web Technologies** | HTML5, CSS3 |
+| **AI & Machine Learning** | YOLOv8, CNN, OpenCV |
+| **Developer Tools** | Git, GitHub, VS Code, Android Studio |
 
 ### Technology Stack
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=java,python,dart,flutter,firebase,flask,html,css,git,github,vscode,androidstudio](https://skillicons.dev/icons?i=java,python,dart,flutter,firebase,flask,html,css,git,github,vscode,androidstudio)" alt="Technology stack" />
-\</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=java,python,dart,flutter,firebase,flask,html,css,git,github,vscode,androidstudio" alt="Technology stack" />
+</p>
 
 ---
 
@@ -120,18 +120,18 @@ A machine learning project focused on predicting traffic congestion using histor
 
 ## 🏆 Achievements & Recognition
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/NASA_Space_Apps_2024-Global_Nominee-0B3D91?style=for-the-badge](https://img.shields.io/badge/NASA_Space_Apps_2024-Global_Nominee-0B3D91?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/BBIC_2.0-Second_Prize-DAA520?style=for-the-badge](https://img.shields.io/badge/BBIC_2.0-Second_Prize-DAA520?style=for-the-badge)" />
-\</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/NASA_Space_Apps_2024-Global_Nominee-0B3D91?style=for-the-badge" alt="NASA Space Apps 2024 Global Nominee" />
+  <img src="https://img.shields.io/badge/BBIC_2.0-Second_Prize-DAA520?style=for-the-badge" alt="BBIC 2.0 Second Prize" />
+</p>
 
-| Competition                    | Achievement               | Project              |
-| ------------------------------ | ------------------------- | -------------------- |
-| NASA Space Apps Challenge 2024 | 🌍 Global Nominee         | ExoPlanet Explorer   |
-| BBIC 2.0                       | 🥈 Second Prize – ₹30,000 | OilSense             |
-| HackXelerate 2025              | 🏆 Domain Prize – ₹15,000 | Farmelon             |
-| Ideathon 2025                  | 🥉 Third Prize – ₹10,000  | OilSense             |
-| Hackerrupt 2024                | 4th Place                 | Smart Traffic System |
+| Competition | Achievement | Project |
+|---|---|---|
+| NASA Space Apps Challenge 2024 | 🌍 Global Nominee | ExoPlanet Explorer |
+| BBIC 2.0 | 🥈 Second Prize – ₹30,000 | OilSense |
+| HackXelerate 2025 | 🏆 Domain Prize – ₹15,000 | Farmelon |
+| Ideathon 2025 | 🥉 Third Prize – ₹10,000 | OilSense |
+| Hackerrupt 2024 | 4th Place | Smart Traffic System |
 
 ---
 
@@ -155,24 +155,38 @@ A machine learning project focused on predicting traffic congestion using histor
 
 ## 📊 GitHub Statistics
 
-\<p align="center">
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=karthikeyankk05&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=karthikeyankk05\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" alt="GitHub Stats" />
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=karthikeyankk05&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=karthikeyankk05\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages" />
-\</p>
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=karthikeyankk05&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=karthikeyankk05&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://streak-stats.demolab.com?user=karthikeyankk05&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=karthikeyankk05\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak" />
-\</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=karthikeyankk05&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
+</p>
 
 ---
 
 ## 🌐 Connect With Me
 
-\<p align="left">   \<a href="[https://linkedin.com/in/karthikeyan-s-956227217/](https://linkedin.com/in/karthikeyan-s-956227217/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="[https://karthikeyankk0059-portfolio.vercel.app/](https://karthikeyankk0059-portfolio.vercel.app/)">     \<img src="[https://img.shields.io/badge/Portfolio-Explore-000000?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-Explore-000000?style=for-the-badge\&logo=vercel\&logoColor=white)" />   \</a>   \<a href="[https://github.com/karthikeyankk05](https://github.com/karthikeyankk05)">     \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="mailto\:karthikeyankk0059\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a> \</p>
+<p align="left">
+  <a href="https://linkedin.com/in/karthikeyan-s-956227217/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://karthikeyankk0059-portfolio.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-Explore-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://github.com/karthikeyankk05">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="mailto:karthikeyankk0059@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
 
 ---
 
-\<p align="center">
-&#x20; \### 💡 Learn. Build. Solve. Repeat.
-&#x20; \<i>Turning curiosity into code and ideas into impact.\</i>
-\</p>
+<h3 align="center">💡 Learn. Build. Solve. Repeat.</h3>
+
+<p align="center">
+  <i>Turning curiosity into code and ideas into impact.</i>
+</p>
